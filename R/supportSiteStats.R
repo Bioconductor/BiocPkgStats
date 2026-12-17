@@ -32,7 +32,7 @@ supportSiteStats <-
     snames <- c("usediff", "toplevel", "questions", "respdiff", "from", "to")
     stats <- structure(
         vector("list", length = length(snames)),
-        .Names = snames
+        names = snames
     )
     stats[["userdiff"]] <- stat1$users - stat0$users
     stats[["toplevdiff"]] <- stat1$toplevel - stat0$toplevel

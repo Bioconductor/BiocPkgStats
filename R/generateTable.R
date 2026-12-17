@@ -62,7 +62,7 @@ generateTable <- function(packages, gh_org, since_date) {
                 since_date = pkgrow[['sinceDate']],
                 gh_org = pkgrow[["org"]]
             )
-        ), .Names = pkgrow[['package']])
+        ), names = pkgrow[['package']])
     })
     allrows <- unlist(allrows, recursive = FALSE)
     stats_res <- do.call(rbind, allrows)
